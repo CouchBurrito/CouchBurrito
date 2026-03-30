@@ -1,6 +1,6 @@
 ## Hello there
 
-##Currently a student at UMBC, majoring in Computer Science and Mechanical Engineering
+Currently a student at UMBC, majoring in Computer Science and Mechanical Engineering
 
 <!--
 **CouchBurrito/CouchBurrito** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
